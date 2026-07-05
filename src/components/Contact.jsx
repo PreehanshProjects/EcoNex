@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { waLink } from '../config'
 import Reveal from './Reveal'
+import WholesaleForm from './WholesaleForm'
 
 export default function Contact() {
   const { t, i18n } = useTranslation()
@@ -30,12 +31,10 @@ export default function Contact() {
                 {t('contact.ctaWhatsapp')}
               </a>
               <a
-                href={waLink('wholesale', i18n.language)}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#wholesale-form"
                 className="btn border border-white/25 text-sand hover:border-teal-light hover:bg-teal-light/10"
               >
-                {t('contact.ctaWholesale')} <span aria-hidden="true">→</span>
+                {t('contact.ctaWholesale')} <span aria-hidden="true">↓</span>
               </a>
             </div>
           </Reveal>
@@ -72,6 +71,20 @@ export default function Contact() {
             </div>
           </Reveal>
         </div>
+
+        {/* Wholesale enquiry form */}
+        <Reveal
+          id="wholesale-form"
+          className="mt-6 scroll-mt-24 border border-white/[0.14] bg-white/5 p-7 sm:mt-8 sm:p-10"
+        >
+          <div className="mb-6 max-w-[560px]">
+            <h3 className="font-serif text-[26px] leading-tight text-white sm:text-[30px]">
+              {t('form.title')}
+            </h3>
+            <p className="mt-2 text-[15px] leading-[1.6] text-[#a9bcc8]">{t('form.subtitle')}</p>
+          </div>
+          <WholesaleForm />
+        </Reveal>
       </div>
     </section>
   )

@@ -125,6 +125,28 @@
     "findLabel": "Nous trouver",
     "location": "Port-Louis, Maurice"
   },
+  "form": {
+    "title": "Demande de gros",
+    "subtitle": "Parlez-nous un peu de votre entreprise et nous vous répondrons. Vous préférez discuter ? Utilisez WhatsApp ci-dessus.",
+    "name": "Votre nom",
+    "business": "Nom de l’entreprise",
+    "businessOptional": "Nom de l’entreprise (facultatif)",
+    "email": "E-mail",
+    "phone": "Téléphone / WhatsApp",
+    "phoneOptional": "Téléphone / WhatsApp (facultatif)",
+    "message": "Comment pouvons-nous vous aider ?",
+    "messagePlaceholder": "Les marques ou produits qui vous intéressent, les quantités, les délais…",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi…",
+    "orWhatsapp": "Envoyer plutôt via WhatsApp",
+    "successTitle": "Merci — message bien reçu.",
+    "successBody": "Nous vous recontacterons très vite. Pour toute urgence, écrivez-nous sur WhatsApp.",
+    "sendAnother": "Envoyer une autre demande",
+    "errorTitle": "Une erreur s’est produite.",
+    "errorBody": "Votre message n’a pas pu être envoyé. Réessayez, ou écrivez-nous sur WhatsApp.",
+    "required": "Veuillez remplir ce champ.",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide."
+  },
   "footer": {
     "rights": "© {{year}} ECONEX · Port-Louis, Maurice"
   },

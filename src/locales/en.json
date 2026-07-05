@@ -125,6 +125,28 @@
     "findLabel": "Find us",
     "location": "Port Louis, Mauritius"
   },
+  "form": {
+    "title": "Wholesale enquiry",
+    "subtitle": "Tell us a little about your business and we’ll get back to you. Prefer to chat? Use WhatsApp above.",
+    "name": "Your name",
+    "business": "Business name",
+    "businessOptional": "Business name (optional)",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "phoneOptional": "Phone / WhatsApp (optional)",
+    "message": "How can we help?",
+    "messagePlaceholder": "The brands or products you’re interested in, quantities, timeline…",
+    "submit": "Send enquiry",
+    "sending": "Sending…",
+    "orWhatsapp": "Send via WhatsApp instead",
+    "successTitle": "Thank you — message received.",
+    "successBody": "We’ll be in touch shortly. For anything urgent, reach us on WhatsApp.",
+    "sendAnother": "Send another enquiry",
+    "errorTitle": "Something went wrong.",
+    "errorBody": "Your message couldn’t be sent. Please try again, or reach us on WhatsApp.",
+    "required": "Please fill in this field.",
+    "invalidEmail": "Please enter a valid email address."
+  },
   "footer": {
     "rights": "© {{year}} ECONEX · Port Louis, Mauritius"
   },

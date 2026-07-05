@@ -12,9 +12,15 @@ const LINKS = [
 
 function Logo() {
   return (
-    <a href="#top" className="flex items-center gap-3" aria-label="ECONEX home">
-      <span className="font-serif text-[22px] font-semibold tracking-[0.06em] text-navy">ECONEX</span>
-      <span aria-hidden="true" className="inline-block h-2.5 w-2.5 rounded-full bg-teal" />
+    <a href="#top" className="flex items-center" aria-label="ECONEX — Choose Better. Live Greener.">
+      <img
+        src="/assets/econex-logo.png"
+        alt="ECONEX"
+        width="150"
+        height="60"
+        className="h-9 w-auto sm:h-10"
+        loading="eager"
+      />
     </a>
   )
 }

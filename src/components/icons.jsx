@@ -1,3 +1,37 @@
+export function InstagramIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className={className}>
+      <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="1.7" />
+      <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.7" />
+      <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" />
+    </svg>
+  )
+}
+
+export function FacebookIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+      <path d="M14 8.5V7c0-.7.3-1 1-1h1.5V3H14c-2.2 0-3.5 1.4-3.5 3.7V8.5H8.5v3h2V21h3.5v-9.5h2.4l.6-3H14Z" />
+    </svg>
+  )
+}
+
+export function TikTokIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+      <path d="M16.5 3c.3 2 1.6 3.5 3.5 3.8v2.6c-1.3.1-2.5-.3-3.6-1v5.8c0 3.1-2.4 5.5-5.4 5.5S5.6 22.3 5.6 19.2c0-3 2.3-5.4 5.3-5.4.3 0 .6 0 .9.1v2.8c-.3-.1-.6-.2-.9-.2-1.4 0-2.5 1.2-2.5 2.7 0 1.5 1.1 2.6 2.5 2.6 1.5 0 2.6-1.2 2.6-2.9V3h3Z" />
+    </svg>
+  )
+}
+
+export function LinkedInIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+      <path d="M6.5 8.5H3.8V21h2.7V8.5ZM5.1 3.8a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2ZM20.2 21v-6.9c0-3.3-1.8-4.9-4.1-4.9-1.9 0-2.7 1-3.2 1.8V8.5H10.2c0 .8 0 12.5 0 12.5h2.7v-7c0-.4 0-.7.1-1 .3-.7.9-1.5 2-1.5 1.4 0 2 1.1 2 2.7V21h2.9Z" />
+    </svg>
+  )
+}
+
 export function WhatsAppIcon({ className = 'h-5 w-5' }) {
   return (
     <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" className={className}>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update to your live domain on deploy:
+Sitemap: https://econex.mu/sitemap.xml

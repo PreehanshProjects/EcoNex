@@ -60,8 +60,28 @@ async function main() {
     .png()
     .toBuffer()
 
-  // 1) Transparent logo for the site UI.
+  // 1) Transparent logo for the site UI (navy wordmark + teal leaf).
   await sharp(logoPng).toFile(resolve(assets, 'econex-logo.png'))
+
+  // 1b) Light variant for dark backgrounds: recolour the navy wordmark to sand
+  //     while keeping the teal leaf (teal has a high green channel; navy doesn't).
+  {
+    const light = Buffer.from(buffer)
+    for (let i = 0; i < light.length; i += channels) {
+      if (light[i + 3] === 0) continue
+      const g = light[i + 1]
+      const b = light[i + 2]
+      const isTeal = g > 105 && b > 100 // teal leaf — leave as-is
+      if (!isTeal) {
+        light[i] = SAND.r
+        light[i + 1] = SAND.g
+        light[i + 2] = SAND.b
+      }
+    }
+    await sharp(light, { raw: { width, height, channels } })
+      .png()
+      .toFile(resolve(assets, 'econex-logo-light.png'))
+  }
 
   // 2) Icons (sand background so the navy wordmark reads on it).
   for (const [name, size] of [

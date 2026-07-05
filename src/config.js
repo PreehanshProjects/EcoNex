@@ -2,6 +2,19 @@
 // Update WHATSAPP_NUMBER to the real number (international format, digits only).
 export const WHATSAPP_NUMBER = '23059999999'
 
+// Social profiles shown in the footer. Set to '' (empty) to hide a given icon.
+// Replace the placeholder handles with the real ECONEX profiles.
+export const SOCIAL = {
+  instagram: 'https://instagram.com/econex.mu',
+  facebook: 'https://facebook.com/econex.mu',
+  tiktok: '',
+  linkedin: '',
+}
+
+// Optional lead-capture endpoint for the wholesale form (e.g. a Formspree /
+// Getform / Basin URL). Leave '' to fall back to a pre-filled WhatsApp message.
+export const FORM_ENDPOINT = ''
+
 const GREETINGS = {
   general: {
     en: "Hi ECONEX — I'd love to learn more about your brands.",
