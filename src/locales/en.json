@@ -1,0 +1,135 @@
+{
+  "brand": {
+    "name": "ECONEX",
+    "tagline": "Choose Better. Live Greener."
+  },
+  "nav": {
+    "story": "Story",
+    "values": "Values",
+    "brands": "Brands",
+    "wholesale": "Wholesale",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu",
+    "close": "Close menu",
+    "language": "Language"
+  },
+  "hero": {
+    "location": "Based in Mauritius",
+    "titleLine1": "Choose better.",
+    "titleLine2": "Live greener.",
+    "lead": "A Mauritian family of brands sourcing sustainable, eco-conscious products — for families, for businesses, and for every stage of life across the Indian Ocean.",
+    "ctaWhatsapp": "Message us on WhatsApp",
+    "ctaBrands": "Browse the brands",
+    "statNumber": "6",
+    "statLabel": "brands, one shared promise to people & planet",
+    "imageAlt": "ECONEX — sustainable, eco-conscious living"
+  },
+  "strip": {
+    "hospitality": "Hospitality",
+    "baby": "Baby & Toddler",
+    "elderly": "Elderly Wellness",
+    "beauty": "Beauty & Self-care",
+    "smart": "Smart Home",
+    "ecotech": "Eco-Tech"
+  },
+  "story": {
+    "index": "01",
+    "eyebrow": "Our Story",
+    "heading": "Doing right by the planet shouldn’t mean compromising.",
+    "body": "ECONEX was founded in Mauritius with a simple belief: doing right by the planet shouldn’t mean compromising on quality, convenience, or affordability. What started as a focus on eco-friendly disposables for hotels and events has grown into a family of brands spanning hospitality, baby care, elderly wellness, beauty, and the smart home — all sourced responsibly and brought to the Indian Ocean region with one shared promise.",
+    "missionLabel": "Our Mission",
+    "mission": "To make sustainable choices the easy choice — for families, for businesses, and for every stage of life — across Mauritius and the wider region."
+  },
+  "values": {
+    "index": "02",
+    "eyebrow": "What ECONEX Stands For",
+    "heading": "Six letters. Six promises we keep.",
+    "intro": "Everything we source and every decision we make is measured against these.",
+    "items": {
+      "e1": { "title": "Earth First", "text": "Every choice we make puts the planet first." },
+      "c": { "title": "Compassionate", "text": "We care — for our customers, our community, our world." },
+      "o": { "title": "Outstanding Quality", "text": "No shortcuts. Ever." },
+      "n": { "title": "Nurture", "text": "We protect what matters most — people and planet." },
+      "e2": { "title": "Ethical Always", "text": "From source to shelf, we do what’s right." },
+      "x": { "title": "eXceptional Experience", "text": "We don’t just meet expectations — we exceed them." }
+    }
+  },
+  "brands": {
+    "index": "03",
+    "eyebrow": "The Family of Brands",
+    "heading": "One promise, expressed six ways.",
+    "intro": "Each brand is built for a different part of life — all sourced responsibly, all under ECONEX.",
+    "parentLabel": "Parent Brand",
+    "parent": {
+      "name": "ECONEX",
+      "tagline": "“Choose Better. Live Greener.”",
+      "text": "A Mauritius-based import, wholesale and distribution company sourcing sustainable, eco-conscious products. The parent brand brings together every sub-brand under one shared promise: better for people, and better for the planet."
+    },
+    "items": {
+      "champs": {
+        "category": "Baby & Toddler",
+        "name": "Little Champs",
+        "tagline": "“Big Steps for Little Champs.”",
+        "text": "Eco-friendly essentials for growing toddlers, from gentle potty training pants to wholesome organic snacks — helping parents raise healthier, greener little ones."
+      },
+      "golden": {
+        "category": "Elderly Wellness",
+        "name": "Golden Care",
+        "tagline": "“Comfort and Dignity, Every Day.”",
+        "text": "Thoughtful wellness products for elderly care — incontinence solutions, nutritional support and gentle skincare, designed to support healthy, dignified ageing."
+      },
+      "bloom": {
+        "category": "Wellness & Beauty",
+        "name": "Bloom",
+        "tagline": "“Bloom Beautifully, Naturally.”",
+        "text": "A wellness and beauty line celebrating self-care — clean, considered products that help you look good and feel good, naturally."
+      },
+      "ecoserve": {
+        "category": "Hospitality & Events",
+        "name": "EcoServe",
+        "tagline": "“Sustainable Hospitality, Served Simply.”",
+        "text": "Eco-friendly disposables for hotels, restaurants, and events — sustainable tableware, cutlery and straws that let businesses serve responsibly without compromise."
+      },
+      "smart": {
+        "category": "Smart Home & Eco-Tech",
+        "name": "Smart Living",
+        "tagline": "“Smarter Homes, Greener Living.”",
+        "text": "Smart, energy-saving home products designed to help households reduce waste and energy use — bringing eco-tech innovation into everyday living."
+      }
+    }
+  },
+  "operate": {
+    "eyebrow": "Where We Operate",
+    "heading": "Proudly Mauritian — reaching across the Indian Ocean.",
+    "home": "Home base · Port Louis",
+    "horizon": "On the horizon",
+    "places": {
+      "mauritius": "Mauritius",
+      "reunion": "Réunion",
+      "seychelles": "Seychelles",
+      "rodrigues": "Rodrigues"
+    }
+  },
+  "contact": {
+    "eyebrow": "Let’s Talk",
+    "headingLine1": "Become a stockist,",
+    "headingLine2": "or just say hello.",
+    "body": "Whether you’re a family looking for greener everyday essentials or a business exploring wholesale, we’d love to hear from you. The fastest way to reach us is WhatsApp.",
+    "ctaWhatsapp": "Chat on WhatsApp",
+    "ctaWholesale": "Wholesale enquiry",
+    "whatsappLabel": "WhatsApp",
+    "phone": "+230 5999 9999",
+    "emailLabel": "Email",
+    "email": "hello@econex.mu",
+    "emailNote": "Placeholder — update anytime",
+    "findLabel": "Find us",
+    "location": "Port Louis, Mauritius"
+  },
+  "footer": {
+    "rights": "© {{year}} ECONEX · Port Louis, Mauritius"
+  },
+  "floating": {
+    "label": "Chat with us",
+    "aria": "Chat on WhatsApp"
+  }
+}

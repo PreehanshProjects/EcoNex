@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* account for the sticky header when jumping to anchors */
+    scroll-padding-top: 72px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-sand text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+    /* prevent horizontal jitter on small screens */
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #3a8c87;
+    color: #fff;
+  }
+
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Horizontal padding that grows with the viewport — keeps content off the
+     edges on phones while opening up on desktop. */
+  .shell {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-10;
+  }
+
+  /* Pill button base — generous tap targets for touch. */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full text-[15px] font-medium
+      transition-transform transition-colors duration-200 min-h-[48px] px-6;
+  }
+
+  .eyebrow {
+    @apply text-[12px] font-semibold uppercase tracking-[0.24em];
+  }
+}
+
+/* Scroll reveal — armed elements start hidden, .is-visible fades them up. */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.85s cubic-bezier(0.16, 0.8, 0.3, 1),
+    transform 0.85s cubic-bezier(0.16, 0.8, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

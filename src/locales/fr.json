@@ -1,0 +1,135 @@
+{
+  "brand": {
+    "name": "ECONEX",
+    "tagline": "Choisir mieux. Vivre plus vert."
+  },
+  "nav": {
+    "story": "Histoire",
+    "values": "Valeurs",
+    "brands": "Marques",
+    "wholesale": "Grossiste",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu",
+    "close": "Fermer le menu",
+    "language": "Langue"
+  },
+  "hero": {
+    "location": "Basés à Maurice",
+    "titleLine1": "Choisir mieux.",
+    "titleLine2": "Vivre plus vert.",
+    "lead": "Une famille de marques mauriciennes qui sélectionne des produits durables et éco-responsables — pour les familles, pour les entreprises, et pour chaque étape de la vie à travers l’océan Indien.",
+    "ctaWhatsapp": "Écrivez-nous sur WhatsApp",
+    "ctaBrands": "Découvrir les marques",
+    "statNumber": "6",
+    "statLabel": "marques, une même promesse envers les humains et la planète",
+    "imageAlt": "ECONEX — un mode de vie durable et éco-responsable"
+  },
+  "strip": {
+    "hospitality": "Hôtellerie",
+    "baby": "Bébé & Tout-petit",
+    "elderly": "Bien-être des aînés",
+    "beauty": "Beauté & Soins",
+    "smart": "Maison connectée",
+    "ecotech": "Éco-technologie"
+  },
+  "story": {
+    "index": "01",
+    "eyebrow": "Notre Histoire",
+    "heading": "Respecter la planète ne devrait jamais être un compromis.",
+    "body": "ECONEX est née à Maurice d’une conviction simple : respecter la planète ne devrait pas signifier renoncer à la qualité, à la praticité ou à l’accessibilité. Ce qui a commencé par des jetables éco-responsables pour les hôtels et les événements est devenu une famille de marques couvrant l’hôtellerie, les soins de bébé, le bien-être des aînés, la beauté et la maison connectée — le tout sélectionné de façon responsable et proposé à la région de l’océan Indien avec une même promesse.",
+    "missionLabel": "Notre Mission",
+    "mission": "Faire du choix durable le choix le plus simple — pour les familles, pour les entreprises, et pour chaque étape de la vie — à Maurice et dans toute la région."
+  },
+  "values": {
+    "index": "02",
+    "eyebrow": "Ce que représente ECONEX",
+    "heading": "Six lettres. Six promesses tenues.",
+    "intro": "Chaque produit sélectionné et chaque décision prise sont mesurés à l’aune de ces valeurs.",
+    "items": {
+      "e1": { "title": "La Terre d’abord", "text": "Chacun de nos choix place la planète au premier plan." },
+      "c": { "title": "Bienveillants", "text": "Nous prenons soin — de nos clients, de notre communauté, de notre monde." },
+      "o": { "title": "Qualité irréprochable", "text": "Aucun compromis. Jamais." },
+      "n": { "title": "Protéger", "text": "Nous protégeons ce qui compte le plus — les humains et la planète." },
+      "e2": { "title": "Toujours éthiques", "text": "De la source au rayon, nous faisons ce qui est juste." },
+      "x": { "title": "Expérience eXceptionnelle", "text": "Nous ne répondons pas seulement aux attentes — nous les dépassons." }
+    }
+  },
+  "brands": {
+    "index": "03",
+    "eyebrow": "La famille de marques",
+    "heading": "Une promesse, déclinée de six façons.",
+    "intro": "Chaque marque est pensée pour un moment de vie différent — toutes sélectionnées de façon responsable, toutes sous ECONEX.",
+    "parentLabel": "Marque mère",
+    "parent": {
+      "name": "ECONEX",
+      "tagline": "« Choisir mieux. Vivre plus vert. »",
+      "text": "Une société mauricienne d’import, de vente en gros et de distribution qui sélectionne des produits durables et éco-responsables. La marque mère réunit chaque sous-marque autour d’une même promesse : mieux pour les humains, et mieux pour la planète."
+    },
+    "items": {
+      "champs": {
+        "category": "Bébé & Tout-petit",
+        "name": "Little Champs",
+        "tagline": "« De grands pas pour les petits champions. »",
+        "text": "Des essentiels éco-responsables pour les tout-petits qui grandissent, des culottes d’apprentissage douces aux en-cas bio sains — pour aider les parents à élever des enfants en meilleure santé et plus verts."
+      },
+      "golden": {
+        "category": "Bien-être des aînés",
+        "name": "Golden Care",
+        "tagline": "« Confort et dignité, chaque jour. »",
+        "text": "Des produits de bien-être pensés pour les aînés — solutions d’incontinence, soutien nutritionnel et soins de la peau doux, conçus pour accompagner un vieillissement sain et digne."
+      },
+      "bloom": {
+        "category": "Bien-être & Beauté",
+        "name": "Bloom",
+        "tagline": "« S’épanouir, naturellement. »",
+        "text": "Une ligne de bien-être et de beauté qui célèbre le soin de soi — des produits propres et réfléchis pour se sentir bien et rayonner, naturellement."
+      },
+      "ecoserve": {
+        "category": "Hôtellerie & Événements",
+        "name": "EcoServe",
+        "tagline": "« L’hôtellerie durable, servie simplement. »",
+        "text": "Des jetables éco-responsables pour les hôtels, les restaurants et les événements — vaisselle, couverts et pailles durables qui permettent aux entreprises de servir de façon responsable, sans compromis."
+      },
+      "smart": {
+        "category": "Maison connectée & Éco-tech",
+        "name": "Smart Living",
+        "tagline": "« Des maisons plus intelligentes, une vie plus verte. »",
+        "text": "Des produits connectés et économes en énergie, conçus pour aider les foyers à réduire leurs déchets et leur consommation — l’innovation éco-tech au quotidien."
+      }
+    }
+  },
+  "operate": {
+    "eyebrow": "Où nous opérons",
+    "heading": "Fièrement mauriciens — au service de tout l’océan Indien.",
+    "home": "Siège · Port-Louis",
+    "horizon": "À l’horizon",
+    "places": {
+      "mauritius": "Maurice",
+      "reunion": "Réunion",
+      "seychelles": "Seychelles",
+      "rodrigues": "Rodrigues"
+    }
+  },
+  "contact": {
+    "eyebrow": "Parlons-en",
+    "headingLine1": "Devenez revendeur,",
+    "headingLine2": "ou dites-nous simplement bonjour.",
+    "body": "Que vous soyez une famille à la recherche d’essentiels plus verts au quotidien ou une entreprise intéressée par la vente en gros, nous serions ravis d’échanger avec vous. Le plus rapide, c’est WhatsApp.",
+    "ctaWhatsapp": "Discuter sur WhatsApp",
+    "ctaWholesale": "Demande de gros",
+    "whatsappLabel": "WhatsApp",
+    "phone": "+230 5999 9999",
+    "emailLabel": "E-mail",
+    "email": "hello@econex.mu",
+    "emailNote": "Provisoire — modifiable à tout moment",
+    "findLabel": "Nous trouver",
+    "location": "Port-Louis, Maurice"
+  },
+  "footer": {
+    "rights": "© {{year}} ECONEX · Port-Louis, Maurice"
+  },
+  "floating": {
+    "label": "Discutez avec nous",
+    "aria": "Discuter sur WhatsApp"
+  }
+}
