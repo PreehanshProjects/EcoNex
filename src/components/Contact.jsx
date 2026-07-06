@@ -61,7 +61,9 @@ export default function Contact() {
                 >
                   {t('contact.email')}
                 </a>
-                <div className="mt-1 text-[12.5px] text-[#7a8a95]">{t('contact.emailNote')}</div>
+                {t('contact.emailNote') && (
+                  <div className="mt-1 text-[12.5px] text-[#7a8a95]">{t('contact.emailNote')}</div>
+                )}
               </div>
               <div className="h-px bg-white/10" />
               <div>

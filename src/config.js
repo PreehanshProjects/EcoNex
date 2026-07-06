@@ -1,6 +1,6 @@
 // Central place to update contact details without touching components.
 // Update WHATSAPP_NUMBER to the real number (international format, digits only).
-export const WHATSAPP_NUMBER = '23059999999'
+export const WHATSAPP_NUMBER = '23052515502'
 
 // Social profiles shown in the footer. Set to '' (empty) to hide a given icon.
 // Replace the placeholder handles with the real ECONEX profiles.
